@@ -1,0 +1,12 @@
+# Ten complaint types, written after reading 200 random low-star reviews.
+# A review can have several types, or none when it is unclear.
+cost: Price, paywalls, or being pushed to upgrade
+billing: Unexpected charges, refunds, trials that bill early, trouble cancelling
+bugs: Crashes, freezes, features that stop working, lost progress, harm to the phone
+login: Cannot sign up, sign in or get past setup, or objects to having to
+forced_install: Came with the phone or appeared by itself, or cannot be removed
+privacy: Tracking, spying, or being asked for too much personal information
+unhelpful: Content or chatbot replies that are wrong, generic, off-putting or no help
+people: Therapists, listeners or other users who were absent, unkind or unsafe
+usability: Confusing design, missing features, too many notifications or adverts
+support: The company did not answer, or answered badly

@@ -1,0 +1,11 @@
+{
+  "rows": 200972,
+  "unique_ids": 200972,
+  "apps": 73,
+  "first_date": "2011-03-29",
+  "last_date": "2023-07-11",
+  "empty_reviews": 21,
+  "bad_ratings": 0,
+  "exact_duplicates": 4405,
+  "complaints_kept": 41027
+}

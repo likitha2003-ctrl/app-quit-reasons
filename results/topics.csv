@@ -1,0 +1,15 @@
+topic,reviews,words,closest_type,share_of_that_type
+none,2777,"app, just, dont, like, use, phone",bugs,0.3
+0,1775,"free, subscription, trial, app, cancel, charged",cost,0.5
+1,925,"phone, uninstall, want, app, dont, google",forced_install,0.67
+2,653,"therapist, mental, health, help, mental health, therapy",people,0.41
+3,414,"account, sign, password, log, email, tried",login,0.97
+4,265,"sleep, free, listen, pay, sounds, app",cost,0.7
+5,237,"people, listeners, app, just, talk, chat",usability,0.49
+6,219,"meditation, meditations, app, free, meditate, just",cost,0.56
+7,192,"notifications, reminders, habits, app, day, notification",usability,0.73
+8,168,"open, screen, app, black, crashes, crashing",bugs,0.99
+9,121,"settings, settings app, setting, update, app, keeps",bugs,0.89
+10,116,"test, tests, personality, quiz, questions, pay",cost,0.46
+11,72,"star, reviews, review, stars, app, rating",usability,0.28
+12,66,"time, bedtime, screen time, mode, timer, screen",bugs,0.73
